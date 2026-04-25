@@ -1,0 +1,27 @@
+void setup()
+{
+  unsigned char ledPin;
+  for(ledPin = 1; ledPin <= 8; ledPin++)  // Fix: ledpin,=8 → ledPin <= 8
+  {
+    pinMode(ledPin, OUTPUT);  // Fix: PinMode → pinMode
+  }
+}
+
+void loop()
+{
+  unsigned char ledPin;  // Fix: Unsigned. Char → unsigned char
+  
+  // Turn LEDs 1 to 8 ON one by one
+  for(ledPin = 1; ledPin <= 8; ledPin++)  // Fix: ledpin=1, → ledPin = 1;
+  {
+    digitalWrite(ledPin, HIGH);  // Fix: DigitalWrite → digitalWrite
+    delay(1000);
+  }
+  
+  // Turn LEDs 1 to 8 OFF one by one  
+  for(ledPin = 1; ledPin <= 8; ledPin++)
+  {
+    digitalWrite(ledPin, LOW);   // Fix: low → LOW
+    delay(300);
+  }
+}
